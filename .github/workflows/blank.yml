@@ -5,5 +5,5 @@ jobs:
    runs-on: ubuntu-latest
    steps :
      - name: h
-       run: eche "hii"
+       run: echo "hii"
   
