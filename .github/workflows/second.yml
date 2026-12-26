@@ -1,0 +1,14 @@
+name: second
+on: push
+jobs:
+  second:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second;
+        run: echo "Running second job"
+
+  third:
+    runs-on: ubuntu-latest
+    steps:
+      - name: third;
+        run: echo "Running third job"
